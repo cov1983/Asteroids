@@ -26,6 +26,7 @@ def main():
         screen.fill("black")
 
         # Game logic would go here
+        player.update(dt)
         player.draw(screen)  
 
         # Update display
