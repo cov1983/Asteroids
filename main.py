@@ -41,7 +41,7 @@ def main():
         updatable.update(dt)
 
         for asteroid in asteroids:
-            if player.collides_with(asteroid):
+            if asteroid.collides_with(player):
                 log_event("player_hit")
                 print("Game over!")
                 sys.exit()
@@ -50,8 +50,8 @@ def main():
         screen.fill("black")
 
         # Drawing
-        for player in drawable:
-            player.draw(screen)
+        for drawable_object in drawable:
+            drawable_object.draw(screen)
 
         # Update display  
         pygame.display.flip()
